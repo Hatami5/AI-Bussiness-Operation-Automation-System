@@ -1,0 +1,11 @@
+order_id,client_name,payment_method,status,amount,payment_date
+1001,Ali Khan,Bank Transfer,paid,1200,2026-03-02
+1002,Sara Ahmed,Stripe,pending,800,
+1003,Umar Farooq,PayPal,pending,500,
+1004,Zara Malik,Bank Transfer,paid,1500,2026-03-05
+1005,Ahmed Raza,Stripe,paid,900,2026-03-06
+1006,Ayesha Noor,PayPal,pending,700,
+1007,Hassan Ali,Bank Transfer,paid,2000,2026-03-08
+1008,Maria Khan,Stripe,pending,650,
+1009,Usman Tariq,PayPal,pending,400,
+1010,Noor Fatima,Bank Transfer,paid,1800,2026-03-11
