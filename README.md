@@ -1,4 +1,4 @@
-# AI-Business Operation Automation System
+# AI-Business Operation Automation Hub
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Active-brightgreen" alt="Status">
